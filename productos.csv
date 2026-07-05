@@ -1,0 +1,13 @@
+nombre_producto,categoria,precio,stock,descripcion
+GPS Garmin Aera 760,Aviónica,45000.00,8,Navegador GPS portátil para aviación general
+Transpondedor ADS-B uAvionix,Aviónica,32000.00,7,Transpondedor ADS-B Out para aeronaves ligeras
+Altímetro digital Kollsman,Aviónica,22000.00,4,Altímetro digital certificado para cabina
+Auriculares Bose A20,Equipo de Piloto,68000.00,5,Audífonos con cancelación de ruido para pilotos
+Casco de vuelo Gentex,Equipo de Piloto,27500.00,3,Casco de vuelo con visera antireflejo
+Chaleco reflectante de rampa,Equipo de Piloto,1200.00,30,Chaleco de seguridad para personal de rampa
+Dron DJI Mavic 3,Drones y UAV,95000.00,6,Dron profesional con cámara 4K para inspección aérea
+Batería LiPo 6S 6000mAh,Drones y UAV,5200.00,20,Batería de alto rendimiento para drones profesionales
+Hélice de repuesto DJI,Drones y UAV,3400.00,15,Hélice de repuesto para dron Mavic serie 3
+Radio VHF Icom A25N,Comunicación,18500.00,12,Radio portátil aeronáutica banda VHF
+Intercomunicador PS Engineering,Comunicación,15600.00,9,Sistema de intercomunicación de cabina para 4 plazas
+Estación meteorológica Kestrel,Comunicación,9800.00,10,Medidor portátil de viento y clima para pista

@@ -1,0 +1,20 @@
+seccion,categoria,producto,metrica,valor
+productos_por_categoria,Aviónica,,n_productos,3
+productos_por_categoria,Aviónica,,precio_promedio,33500.0
+productos_por_categoria,Comunicación,,n_productos,2
+productos_por_categoria,Comunicación,,precio_promedio,17050.0
+productos_por_categoria,Drones Y Uav,,n_productos,3
+productos_por_categoria,Drones Y Uav,,precio_promedio,34533.333333333336
+productos_por_categoria,Equipo De Piloto,,n_productos,3
+productos_por_categoria,Equipo De Piloto,,precio_promedio,32233.333333333332
+valor_inventario,Aviónica,,valor_total,1592000.00
+valor_inventario,Drones Y Uav,,valor_total,915000.00
+valor_inventario,Equipo De Piloto,,valor_total,458500.00
+valor_inventario,Comunicación,,valor_total,362400.00
+bajo_stock,Aviónica,Altímetro digital Kollsman,stock,3
+bajo_stock,Equipo De Piloto,Casco de vuelo Gentex,stock,3
+bajo_stock,Equipo De Piloto,Auriculares Bose A20,stock,5
+movimientos,,Altímetro digital Kollsman,cantidad_total_salida,1
+movimientos,,Dron DJI Mavic 3,cantidad_total_entrada,4
+movimientos,,Dron DJI Mavic 3,cantidad_total_salida,2
+movimientos,,GPS Garmin Aera 760,cantidad_total_entrada,20
